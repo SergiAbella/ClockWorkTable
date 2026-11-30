@@ -197,6 +197,9 @@ importers:
       '@ctt/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@ctt/master':
+        specifier: workspace:*
+        version: link:../../packages/master
       '@ctt/render':
         specifier: workspace:*
         version: link:../../packages/render
@@ -206,6 +209,15 @@ importers:
         version: 7.3.8
 
   packages/core: {}
+
+  packages/master:
+    dependencies:
+      '@ctt/core':
+        specifier: workspace:*
+        version: link:../core
+      '@ctt/render':
+        specifier: workspace:*
+        version: link:../render
 
   packages/render:
     dependencies:

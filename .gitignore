@@ -22,3 +22,6 @@ appsettings.Development.json
 *.secrets.json
 .env
 .env.*
+
+# Datos locales del servidor (escenarios en disco del prototipo)
+server/Api/data/

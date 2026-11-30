@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@ctt/core": "workspace:*",
+    "@ctt/master": "workspace:*",
     "@ctt/render": "workspace:*"
   },
   "devDependencies": {

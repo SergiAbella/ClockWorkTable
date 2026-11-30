@@ -6,6 +6,12 @@
       "runtimeExecutable": "pnpm",
       "runtimeArgs": ["--dir", "D:/Source/ClockWorkTable/client", "dev", "--port", "5173", "--strictPort"],
       "port": 5173
+    },
+    {
+      "name": "api",
+      "runtimeExecutable": "dotnet",
+      "runtimeArgs": ["run", "--project", "D:/Source/ClockWorkTable/server/Api", "--urls", "http://localhost:5080"],
+      "port": 5080
     }
   ]
 }
