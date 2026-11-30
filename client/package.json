@@ -1,0 +1,17 @@
+{
+  "name": "clockworktable-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "build": "pnpm -r --filter ./packages/** build && pnpm --filter ./apps/web build",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck",
+    "dev": "pnpm --filter @ctt/web dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

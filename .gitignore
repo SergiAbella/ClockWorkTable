@@ -1,0 +1,24 @@
+# Dependencias y builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Editores y sistema
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Secretos locales (contraseñas de BD, etc.)
+appsettings.Development.json
+*.secrets.json
+.env
+.env.*
